@@ -10,7 +10,7 @@ InfraShift analyzes a GitHub Pull Request **before** deployment and returns:
 - Predicted infrastructure risk (Low/Medium/High/Critical)               
 - AI-powered forecast (invocations, latency, error rate changes)
 - Recommended actions with evidence
-- Confidence scores with uncertainty flags
+- Confidence scores with uncertainty flags 
 
 ## Architecture
 
