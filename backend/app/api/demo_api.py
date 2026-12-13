@@ -35,7 +35,7 @@ from aws.integration.evidence_service import AWSEvidenceIntegrationService
 logger = logging.getLogger("infrashift.backend.api.demo")
 router = APIRouter()
 
-# Global in-memory storage for demo analyses & test outcomes
+# Global in-memory storage for demo analyses & test outcomes 
 DEMO_ANALYSES_STORE: Dict[str, Dict[str, Any]] = {}
 DEMO_OUTCOMES_STORE: Dict[str, Dict[str, Any]] = {}
 
