@@ -36,7 +36,7 @@ async def github_webhook(request: Request, background_tasks: BackgroundTasks) ->
             logger.warning("Webhook invalid signature [request_id=%s]", request_id)
             raise ForbiddenError("Invalid webhook signature")
 
-    # --- Parse event type ---
+    # --- Parse event type ----
     event_type = request.headers.get("X-GitHub-Event", "")
 
     if event_type != "pull_request":
