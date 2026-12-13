@@ -17,7 +17,7 @@ InfraShift analyzes a GitHub Pull Request **before** deployment and returns:
 ```
 GitHub PR  →  InfraShift Backend  →  AI Analysis  →  Risk Report
                      ↕
-              AWS Evidence + CloudWatch
+              AWS Evidence + CloudWatchs
 ```
 
 ## Team Roles
