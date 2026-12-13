@@ -10,7 +10,7 @@ Provides typed REST API endpoints for frontend and demonstration scenarios:
 Explicitly labels telemetry sources as REAL_AWS_TELEMETRY vs MOCK_DATA_LOCAL_DEV.
 """
 
-import os
+import os 
 import sys
 import uuid
 import logging
