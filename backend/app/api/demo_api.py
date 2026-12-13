@@ -19,7 +19,7 @@ from typing import Dict, List, Optional, Any
 from fastapi import APIRouter, HTTPException, status
 from pydantic import BaseModel, Field
 
-# Ensure workspace root is in sys.path for importing 'aws' package
+# Ensure workspace root is in sys.path for importing 'aws' packages
 _WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 if _WORKSPACE_ROOT not in sys.path:
     sys.path.insert(0, _WORKSPACE_ROOT)
