@@ -25,7 +25,7 @@ async def github_webhook(request: Request, background_tasks: BackgroundTasks) ->
     request_id = get_request_id(request)
     payload_bytes = await request.body()
 
-    # --- Signature validation ----
+    # --- Signature validation ---- 
     if settings.GITHUB_WEBHOOK_SECRET:
         signature = request.headers.get("X-Hub-Signature-256", "")
         if not signature:
