@@ -11,7 +11,7 @@ Explicitly labels telemetry sources as REAL_AWS_TELEMETRY vs MOCK_DATA_LOCAL_DEV
 """
 
 import os 
-import sys
+import sys 
 import uuid
 import logging
 from datetime import datetime, timedelta, timezone
