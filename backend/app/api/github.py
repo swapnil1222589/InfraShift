@@ -66,7 +66,7 @@ async def github_webhook(request: Request, background_tasks: BackgroundTasks) ->
         logger.warning("Webhook missing required fields: repo=%s pr=%s sha=%s", repo_full_name, pr_number, commit_sha)
         return {"status": "ignored", "reason": "Missing required fields"}
 
-    # Normalize repo URL
+    # Normalize repo URL 
     if repo_html_url:
         repo_url = repo_html_url
     else:
