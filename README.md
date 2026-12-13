@@ -50,7 +50,7 @@ python -m venv venv
 venv\Scripts\activate        # Windows
 # source venv/bin/activate   # macOS/Linux
 pip install -r requirements-dev.txt 
-uvicorn app.main:app --reload --port 8000
+uvicorn app.main:app --reload --port 8000 
 ```
 
 Then visit: **http://localhost:8000/docs**
