@@ -26,7 +26,7 @@ Person 4 (Frontend/DX)
   → Reads analysis_id from 202 response, polls /analyses/{id}
   → Displays impact, forecast, recommendations
 ```
-
+ 
 ---
 
 ## Environment Variables for Integration
