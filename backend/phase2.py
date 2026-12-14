@@ -4,7 +4,7 @@ base_dir = r"C:\Users\swapn\.gemini\antigravity\scratch\infrashift-backend\backe
 
 files = {
     "app/repositories/project_repository.py": """import boto3 
-from boto3.dynamodb.conditions import Attr
+from boto3.dynamodb.conditions import Attr 
 from typing import Dict, Optional 
 from app.schemas.project import ProjectResponse
 from app.core.config import settings
