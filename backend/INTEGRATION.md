@@ -17,7 +17,7 @@ Person 1 (AI/Forecasting)
   → Output: AIResponseModel (validated by Pydantic)
 
 Person 2 (AWS/Infrastructure)
-  → Configures LIVE_AWS=true, DynamoDB tables, IAM roles
+  → Configures LIVE_AWS=true, DynamoDB tables, IAM roles 
   → Implements additional resource types in aws_service.py 
   → Verifies CloudWatch metrics collection
 
