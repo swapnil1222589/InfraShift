@@ -11,7 +11,7 @@ from app.core.config import settings
 
 class ProjectRepository:
     def __init__(self):
-        self.db: Dict[str, ProjectResponse] = {}
+        self.db: Dict[str, ProjectResponse] = {} 
         if not settings.LOCAL_MODE:
             self.dynamodb = boto3.resource('dynamodb', region_name=settings.AWS_REGION)
             self.table = self.dynamodb.Table(settings.DYNAMODB_PROJECTS_TABLE)
