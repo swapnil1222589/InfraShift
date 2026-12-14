@@ -25,7 +25,7 @@ Person 4 (Frontend/DX)
   → Calls REST API endpoints documented below
   → Reads analysis_id from 202 response, polls /analyses/{id}
   → Displays impact, forecast, recommendations
-```
+``` 
  
 ---
 
