@@ -3,7 +3,7 @@ import os
 base_dir = r"C:\Users\swapn\.gemini\antigravity\scratch\infrashift-backend\backend"
 
 files = {
-    "app/repositories/project_repository.py": """import boto3
+    "app/repositories/project_repository.py": """import boto3 
 from boto3.dynamodb.conditions import Attr
 from typing import Dict, Optional
 from app.schemas.project import ProjectResponse
