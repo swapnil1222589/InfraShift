@@ -9,7 +9,7 @@ from typing import Dict, Optional
 from app.schemas.project import ProjectResponse
 from app.core.config import settings
 
-class ProjectRepository:
+class ProjectRepository: 
     def __init__(self):
         self.db: Dict[str, ProjectResponse] = {} 
         if not settings.LOCAL_MODE:
