@@ -18,7 +18,7 @@ Person 1 (AI/Forecasting)
 
 Person 2 (AWS/Infrastructure)
   → Configures LIVE_AWS=true, DynamoDB tables, IAM roles
-  → Implements additional resource types in aws_service.py
+  → Implements additional resource types in aws_service.py 
   → Verifies CloudWatch metrics collection
 
 Person 4 (Frontend/DX)
