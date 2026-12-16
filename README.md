@@ -15,13 +15,13 @@ InfraShift analyzes a GitHub Pull Request **before** deployment and returns:
 ## Architecture
 
 ```
-GitHub PR  →  InfraShift Backend  →  AI Analysis  →  Risk Report
+GitHub PR  →  InfraShift Backend  →  AI Analysis  →  Risk Report 
                      ↕
               AWS Evidence + CloudWatchs
 ```
 
 ## Team Roles
-
+ 
 | Role | Responsibility |
 |------|---------------|
 | **Team Lead / Backend & Data** | REST API, GitHub integration, analysis pipeline, AWS/DynamoDB, testing |
