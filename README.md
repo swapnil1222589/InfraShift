@@ -34,7 +34,7 @@ GitHub PR  →  InfraShift Backend  →  AI Analysis  →  Risk Report
 - [x] FastAPI REST API with all required endpoints 
 - [x] GitHub webhook with HMAC-SHA256 validations
 - [x] Idempotent analysis creations
-- [x] Analysis pipeline worker (GitHub → AWS → CloudWatch → AI)
+- [x] Analysis pipeline worker (GitHub → AWS → CloudWatch → AI) 
 - [x] Mock implementations for all external services
 - [x] DynamoDB + local in-memory repositories
 - [x] Structured audit logging
