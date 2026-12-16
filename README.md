@@ -11,7 +11,7 @@ InfraShift analyzes a GitHub Pull Request **before** deployment and returns:
 - AI-powered forecast (invocations, latency, error rate changes)
 - Recommended actions with evidence
 - Confidence scores with uncertainty flags 
-
+ 
 ## Architecture
 
 ```
