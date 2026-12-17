@@ -3,7 +3,7 @@
 import random
 import datetime
 import json
-import os
+import os 
 
 def generate_synthetic_deployments(count=50):
     deployments = []
