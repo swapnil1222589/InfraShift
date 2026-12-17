@@ -5,7 +5,7 @@ import datetime
 import json
 import os 
 
-def generate_synthetic_deployments(count=50):
+def generate_synthetic_deployments(count=50): 
     deployments = []
     change_types = [
         "lambda_memory_increase", "lambda_memory_decrease", 
