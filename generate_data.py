@@ -10,7 +10,7 @@ def generate_synthetic_deployments(count=50):
     change_types = [
         "lambda_memory_increase", "lambda_memory_decrease", 
         "dynamodb_capacity_increase", "api_gateway_caching_enable"
-    ]
+    ] 
     for i in range(count):
         dep_id = f"dep_{i+100}"
         change_type = random.choice(change_types) 
