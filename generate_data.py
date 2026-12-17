@@ -14,7 +14,7 @@ def generate_synthetic_deployments(count=50):
     for i in range(count):
         dep_id = f"dep_{i+100}"
         change_type = random.choice(change_types) 
-        deployment = {
+        deployment = { 
             "deployment_id": dep_id,
             "timestamp": (datetime.datetime.now() - datetime.timedelta(days=random.randint(1, 365))).isoformat(),
             "resource_type": "",
