@@ -2,7 +2,7 @@ import { Analysis } from '../types/analysis';
 import { mockAnalyses } from '../mock/analyses';
 import { USE_MOCK_DATA, simulateNetworkDelay, apiClient } from './client';
 
-export async function getAnalyses(projectId?: string): Promise<Analysis[]> {
+export async function getAnalyses(projectId?: string): Promise<Analysis[]> { 
   if (USE_MOCK_DATA) {
     await simulateNetworkDelay();
     if (!projectId) return [...mockAnalyses];
