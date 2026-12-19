@@ -30,7 +30,7 @@ export async function triggerPRAnalysis(projectId: string, prNumber: number, rep
     const newAnalysis: Analysis = {
       id: `analysis-pr-${prNumber}`,
       projectId,
-      prNumber,
+      prNumber, 
       prTitle: `PR #${prNumber}: Infrastructure resource mutation`,
       repository,
       branch: 'feature/cloud-res-update',
