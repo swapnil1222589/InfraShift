@@ -8,7 +8,7 @@ __pycache__/
 .idea/
 *.log               
 
-# Frontend
+# Frontend 
 frontend/node_modules/
 frontend/dist/
 
