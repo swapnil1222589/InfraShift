@@ -1,7 +1,7 @@
 /**
  * InfraShift API Client
  * Configured for seamless transition between local Mock Data (hackathon/offline demo mode)
- * and production FastAPI / AWS API Gateway endpoints.
+ * and production FastAPI / AWS API Gateway endpoints..
  */
 
 export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://api.infrashift.internal/v1';
