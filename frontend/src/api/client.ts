@@ -26,7 +26,7 @@ export async function apiClient<T>(endpoint: string, options: RequestInit = {}):
   }
 
   const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-    ...options,
+    ...options, 
     headers: {
       'Content-Type': 'application/json',
       Accept: 'application/json',
