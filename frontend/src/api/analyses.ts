@@ -54,7 +54,7 @@ export async function triggerPRAnalysis(projectId: string, prNumber: number, rep
     return newAnalysis;
   }
 
-  return apiClient<Analysis>(`/projects/${projectId}/analyses`, {
+  return apiClient<Analysis>(`/projects/${projectId}/analyses`, { 
     method: 'POST',
     body: JSON.stringify({ prNumber, repository }),
   });
