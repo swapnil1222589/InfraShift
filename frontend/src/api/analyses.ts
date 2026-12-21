@@ -18,7 +18,7 @@ export async function getAnalysisById(id: string): Promise<Analysis | null> {
     await simulateNetworkDelay(180);
     const analysis = mockAnalyses.find((a) => a.id === id || String(a.prNumber) === id);
     return analysis ? { ...analysis } : null;
-  }
+  } 
   return apiClient<Analysis>(`/analyses/${id}`);
 }
 
