@@ -38,7 +38,7 @@ export async function triggerPRAnalysis(projectId: string, prNumber: number, rep
       targetBranch: 'main',
       commitSha: '8d39f1c',
       author: {
-        name: 'Cloud Engineer',
+        name: 'Cloud Engineer', 
         username: 'devops-lead',
       },
       status: 'completed',
