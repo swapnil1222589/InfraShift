@@ -11,7 +11,7 @@ export interface ApiResponse<T> {
   data: T | null;
   error: string | null;
   status: number;
-}
+} 
 
 // Simulated network delay for realistic developer SaaS feel
 export async function simulateNetworkDelay(ms = 220): Promise<void> {
