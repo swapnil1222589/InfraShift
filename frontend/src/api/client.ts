@@ -15,7 +15,7 @@ export interface ApiResponse<T> {
 
 // Simulated network delay for realistic developer SaaS feel
 export async function simulateNetworkDelay(ms = 220): Promise<void> {
-  if (USE_MOCK_DATA) {
+  if (USE_MOCK_DATA) { 
     return new Promise((resolve) => setTimeout(resolve, ms));
   }
 }
