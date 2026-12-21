@@ -1,4 +1,4 @@
-//analyse
+//analyses.ts
 import { Analysis } from '../types/analysis'; 
 import { mockAnalyses } from '../mock/analyses'; 
 import { USE_MOCK_DATA, simulateNetworkDelay, apiClient } from './client';
