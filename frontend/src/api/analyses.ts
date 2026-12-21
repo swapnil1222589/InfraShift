@@ -20,7 +20,7 @@ export async function getAnalysisById(id: string): Promise<Analysis | null> {
     return analysis ? { ...analysis } : null;
   } 
   return apiClient<Analysis>(`/analyses/${id}`);
-}
+} 
 
 export async function triggerPRAnalysis(projectId: string, prNumber: number, repository: string): Promise<Analysis> {
   if (USE_MOCK_DATA) {
